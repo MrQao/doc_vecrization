@@ -1,0 +1,3 @@
+# Optional cloud-backed PDF conversion; not needed for local Markdown RAG.
+mineru-open-sdk
+python-dotenv==1.2.4

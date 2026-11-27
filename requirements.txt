@@ -1,0 +1,5 @@
+# Versions used for the local workflow; install inside a Python 3.11+ environment.
+chromadb==1.5.9
+sentence-transformers==6.3.0
+torch==2.15.0
+python-dotenv==1.2.4

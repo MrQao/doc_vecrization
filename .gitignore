@@ -1,0 +1,39 @@
+# Secrets and personal machine settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store
+# Runtime data, downloaded documents, images and model weights
+output/
+outputs/
+data/
+models/
+*.db
+*.db-*
+*.sqlite*
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+# Earlier local exercises and scratch experiments
+experiments/
+sqldb/sqltest.py
+sqldb/chromabd_build.py
+main.py
+mdnization_text_only.py
